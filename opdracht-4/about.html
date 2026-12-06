@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Garage Utrecht - About</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero hero-about position-relative">
+        <div class="hero-card position-absolute top-0 start-0 hero-offset-top-left text-start">
+            <h1>Over ons</h1>
+            <p>Passie voor klassieke auto's en echt vakmanschap in Utrecht</p>
+            <a href="#content" class="btn btn-banner">Lees meer</a>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-black sticky-top">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="service.html">Service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <span class="nav-divider">&nbsp;</span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link auth-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <span class="nav-divider">|</span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link auth-link" href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="content" class="content-section">
+        <div class="container">
+            <h2>Over Neon Garage</h2>
+            <p>Neon Garage begon in 2016 als een kleine sleutelruimte voor liefhebbers van Amerikaanse en Europese klassiekers. Inmiddels zijn wij uitgegroeid tot een complete werkplaats in Utrecht waar vijf ervaren monteurs dagelijks werken aan onderhoud, restauratie en maatwerk.</p>
+            <p>Wij geloven dat elke auto aandacht verdient. Daarom nemen wij de tijd om samen met de eigenaar het plan door te spreken en houden we je tijdens het hele proces op de hoogte met foto's en updates uit de werkplaats.</p>
+
+            <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                    <div class="info-card">
+                        <h3>Onze werkplaats</h3>
+                        <p class="mb-0">Uitgerust met moderne hefbruggen, diagnose-apparatuur en een aparte afdeling voor elektra en verlichting. Alles onder een dak zodat kwaliteit altijd gecontroleerd blijft.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="info-card">
+                        <h3>Ons team</h3>
+                        <p class="mb-0">Een hecht team van monteurs en autotechnici met jarenlange ervaring. Persoonlijk contact en eerlijk advies staan bij ons altijd op nummer een.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer text-center">
+        <div class="container">
+            <small>&copy; 2026 Neon Garage Utrecht - Alle rechten voorbehouden</small>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Inloggen</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">E-mailadres</label>
+                            <input type="email" class="form-control" id="loginEmail" placeholder="naam@voorbeeld.nl">
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Wachtwoord</label>
+                            <input type="password" class="form-control" id="loginPassword">
+                        </div>
+                        <button type="button" class="btn btn-banner w-100" data-bs-dismiss="modal">Inloggen</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Account aanmaken</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Sluiten"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="regName" class="form-label">Naam</label>
+                            <input type="text" class="form-control" id="regName" placeholder="Jouw naam">
+                        </div>
+                        <div class="mb-3">
+                            <label for="regEmail" class="form-label">E-mailadres</label>
+                            <input type="email" class="form-control" id="regEmail" placeholder="naam@voorbeeld.nl">
+                        </div>
+                        <div class="mb-3">
+                            <label for="regPassword" class="form-label">Wachtwoord</label>
+                            <input type="password" class="form-control" id="regPassword">
+                        </div>
+                        <button type="button" class="btn btn-banner w-100" data-bs-dismiss="modal">Registreren</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

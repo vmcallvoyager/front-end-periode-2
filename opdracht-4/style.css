@@ -1,0 +1,136 @@
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	background-color: #e8e8e8;
+	font-family: Arial, sans-serif;
+}
+
+.navbar {
+	padding: 15px 0;
+}
+
+.navbar-black {
+	background-color: #000000;
+}
+
+.navbar .nav-link {
+	color: #ffffff;
+	margin-right: 18px;
+	transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+	color: #00a2e8;
+}
+
+.auth-link {
+	text-decoration: underline;
+	margin-right: 0;
+}
+
+.nav-divider {
+	color: #888888;
+	padding: 8px 10px;
+}
+
+.hero {
+	height: 100vh;
+	width: 100%;
+	background-position: center center;
+	background-size: cover;
+}
+
+.hero-home {
+	height: calc(100vh - 66px);
+	min-height: 500px;
+	background-image: url("bg-home.jpg");
+}
+
+.hero-about {
+	background-image: url("bg-about.jpg");
+}
+
+.hero-service {
+	background-image: url("bg-service.jpg");
+}
+
+.hero-contact {
+	background-image: url("bg-contact.jpg");
+}
+
+.hero-card {
+	background-color: rgba(0, 0, 0, 0.88);
+	color: #ffffff;
+	padding: 25px 30px;
+	width: 360px;
+	max-width: 90%;
+}
+
+.hero-card-subtle {
+	background-color: rgba(0, 0, 0, 0.65);
+}
+
+.hero-offset-top-left {
+	margin-top: 90px;
+	margin-left: 60px;
+}
+
+.hero-card h1,
+.hero-card h2 {
+	font-size: 28px;
+	font-weight: bold;
+	margin-bottom: 12px;
+}
+
+.hero-card p {
+	margin-bottom: 18px;
+}
+
+.btn-banner {
+	background-color: #00a2e8;
+	color: #ffffff;
+	border: none;
+	border-radius: 0;
+	padding: 8px 18px;
+	transition: background-color 0.2s ease;
+}
+
+.btn-banner:hover {
+	background-color: #0086c3;
+	color: #ffffff;
+}
+
+.content-section {
+	padding: 60px 0 90px 0;
+	min-height: 90vh;
+	scroll-margin-top: 75px;
+}
+
+.content-section h2 {
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+
+.info-card {
+	background-color: #ffffff;
+	border-radius: 6px;
+	padding: 20px;
+	height: 100%;
+}
+
+.site-footer {
+	background-color: #000000;
+	color: #cccccc;
+	padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+	.hero-offset-top-left {
+		margin-top: 40px;
+		margin-left: 20px;
+	}
+}

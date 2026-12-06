@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opdracht 5 - Bubbles</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bubble position-fixed top-0 start-0 m-4 z-3">
+        <p>I scroll with the page!</p>
+    </div>
+
+    <div class="bubble-container position-relative">
+        <div class="bubble position-relative mx-auto">
+            <span class="counter position-absolute top-0 start-100 translate-middle">12</span>
+            <p>I have a little counter at the top right.</p>
+        </div>
+
+        <div class="bubble position-absolute bottom-0 end-0 m-4">
+            <p>I am positioned bottom right of the container</p>
+        </div>
+
+        <div class="bubble position-sticky top-spacing ms-4 mt-4 z-2">
+            <p>I scroll with the page when I reach the top.</p>
+        </div>
+
+        <div class="bubble position-relative shift-right mt-4">
+            <p>I am a little to the right.</p>
+        </div>
+    </div>
+</body>
+</html>
