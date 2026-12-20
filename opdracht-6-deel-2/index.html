@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opdracht 6 Deel 2 - ByteBeat Hardware (Bootstrap)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-light text-dark min-vh-100 d-flex flex-column">
+    <div class="container py-3 flex-grow-1 d-flex flex-column gap-3">
+        <div class="row">
+            <div class="col-12">
+                <header id="home" class="bg-dark text-white rounded-3 px-4 py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+                    <div class="d-flex align-items-center gap-2">
+                        <h1 class="h4 fw-bold mb-0">ByteBeat Hardware</h1>
+                        <span class="badge text-bg-primary d-inline d-md-none">Mobiel</span>
+                        <span class="badge text-bg-info d-none d-md-inline d-lg-none">Tablet</span>
+                        <span class="badge text-bg-success d-none d-lg-inline">Desktop</span>
+                    </div>
+                    <p class="mb-0 small text-white-50">PC onderdelen en gaming gear</p>
+                </header>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <nav class="bg-primary-subtle rounded-3 px-4 py-3 d-flex flex-wrap gap-3">
+                    <a href="#home" class="text-dark text-decoration-none fw-bold">Home</a>
+                    <a href="#promo" class="text-dark text-decoration-none fw-bold">Aanbiedingen</a>
+                    <a href="#categorieen" class="text-dark text-decoration-none fw-bold">Categorieën</a>
+                    <a href="#producten" class="text-dark text-decoration-none fw-bold">Producten</a>
+                    <a href="#footer" class="text-dark text-decoration-none fw-bold">Contact</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <section id="promo" class="bg-danger-subtle border border-danger-subtle rounded-3 p-4 text-center">
+                    <h2 class="h4 fw-bold mb-1">Black Friday Deals</h2>
+                    <p class="mb-0 text-secondary">Tot 25% korting op geselecteerde monitoren en SSD opslag. Alleen deze week geldig!</p>
+                </section>
+            </div>
+        </div>
+
+        <div class="row g-3 flex-grow-1">
+            <div class="col-12 col-lg-3">
+                <aside id="categorieen" class="bg-secondary-subtle rounded-3 p-3 h-100">
+                    <h2 class="h5 fw-bold mb-3">Categorieën</h2>
+                    <ul class="list-unstyled d-flex flex-wrap flex-lg-column gap-2 mb-0">
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Alle producten</a></li>
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Processors</a></li>
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Videokaarten</a></li>
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Monitoren</a></li>
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Geheugen</a></li>
+                        <li><a href="#producten" class="d-block bg-white text-dark text-decoration-none rounded-2 px-3 py-2 small fw-semibold">Opslag</a></li>
+                    </ul>
+                </aside>
+            </div>
+
+            <div class="col-12 col-lg-9">
+                <main id="producten" class="bg-white rounded-3 p-3 h-100 shadow-sm">
+                    <h2 class="h4 fw-bold mb-3">Productoverzicht</h2>
+
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+                        <div class="col">
+                            <article class="bg-primary-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-secondary mb-2">Processor</span>
+                                    <h3 class="h6 fw-bold mb-2">AMD Ryzen 7 7800X3D</h3>
+                                    <p class="small text-secondary mb-0">8 cores, 16 threads en 3D V-Cache voor hoge prestaties in games.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 369,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="bg-primary-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-secondary mb-2">Videokaart</span>
+                                    <h3 class="h6 fw-bold mb-2">NVIDIA RTX 4070 Super</h3>
+                                    <p class="small text-secondary mb-0">12GB GDDR6X geheugen, ideaal voor 1440p gaming en videobewerking.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 629,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="bg-danger-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-danger mb-2">Monitor - Black Friday</span>
+                                    <h3 class="h6 fw-bold mb-2">LG UltraGear 27 inch 165Hz</h3>
+                                    <p class="small text-secondary mb-0">Scherp QHD IPS scherm met 1ms reactietijd voor vloeiend beeld.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 229,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="bg-primary-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-secondary mb-2">Processor</span>
+                                    <h3 class="h6 fw-bold mb-2">Intel Core i5-14600K</h3>
+                                    <p class="small text-secondary mb-0">14 cores en hoge kloksnelheid voor werk, studie en gaming.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 279,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="bg-primary-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-secondary mb-2">Geheugen</span>
+                                    <h3 class="h6 fw-bold mb-2">Corsair Vengeance 32GB DDR5</h3>
+                                    <p class="small text-secondary mb-0">Snelle 2x16GB set op 6000 MHz voor stabiele multitasking.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 109,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <div class="col">
+                            <article class="bg-danger-subtle rounded-3 p-3 h-100 d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <span class="badge text-bg-danger mb-2">Opslag - Black Friday</span>
+                                    <h3 class="h6 fw-bold mb-2">Samsung 990 Pro 2TB SSD</h3>
+                                    <p class="small text-secondary mb-0">Ultrasnelle PCIe 4.0 NVMe SSD voor korte laadtijden.</p>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center gap-2">
+                                    <span class="fw-bold fs-5">&euro; 149,00</span>
+                                    <a href="#footer" class="btn btn-dark btn-sm">Bekijken</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </main>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <footer id="footer" class="bg-dark text-white rounded-3 p-3 text-center small">
+                    <p class="mb-0">&copy; 2026 ByteBeat Hardware - Vragen? Mail naar info@bytebeat.nl</p>
+                </footer>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
